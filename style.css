@@ -1,0 +1,78 @@
+.header-container{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 75px;
+    margin-top:-5px;
+}
+.user-actions{
+    display:flex;
+    gap:15px;
+    margin-right:20px;
+    margin-top:-5px;
+}
+.action-item{
+    display:flex;
+    align-items: center;
+    gap:4px;
+    text-decoration: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 500;
+    font-size:75%;
+    color:#333;
+    transition: all 0s ease;
+}
+.action-item:hover{
+    color:#f27a1a;
+}
+.action-item:hover img{
+    filter: invert(53%) sepia(82%) saturate(2256%) hue-rotate(345deg) brightness(99%) contrast(94%);
+    transition: all 0s ease;
+}
+.trendyol-logo img{
+    margin-left:1px;
+    width:140px;
+    height:35px;
+}
+.search-box{
+    display: flex;
+    align-items: center;
+    gap:10px;
+    background-color: #f3f3f3;
+    border-radius: 6px;
+    padding:10px;
+    width:50%;
+}
+.search-box input{
+    background-color: transparent;
+    border:none;
+    flex:1;
+    padding: 3px;
+}
+.user-actions img{
+    width: 20px;
+    height: 20px;
+}
+@media (max-width: 768px) {
+    
+    .header-container {
+        flex-wrap: wrap;
+        padding: 15px 20px;
+        justify-content: space-between;
+    }
+
+    .search-box {
+        order: 3; 
+        width: 100%;
+        margin: 15px 0 0 0;
+    }
+    .action-item{
+        font-size: 0;
+        gap: 0;
+    }
+    .action-item{
+        width: 22px;
+    }
+    .user-actions{
+        gap:20px;
+    }
+}
