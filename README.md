@@ -2,11 +2,11 @@
 Bu proje, Front-end geliştirme sürecimdeki ilerlememi yansıtan kişisel bir gelişim ve modernizasyon projesidir.
 Temel HTML/CSS yapılarından, modern CSS framework'lerine ve responsive (duyarlı) tasarıma geçiş aşamamı temsil eder.
 
-## 📉 İlk Versiyon (Geçmiş)
+##  İlk Versiyon (Geçmiş)
 Sadece temel HTML/CSS ile yazılmış, mobil uyumluluğu (responsive) olmayan ve elemanların hizalanmasında sorunlar yaşanan basit bir yapı. 
 İç içe giren karmaşık kod bloğu, projenin başlangıç noktasını oluşturmaktadır. *(Bu versiyona projenin Commit geçmişinden, 22 Haziran tarihli kayıtlardan ulaşabilirsiniz.)*
 
-## 🚀 Güncel Versiyon (Yenilikler neler?)
+##  Güncel Versiyon (Yenilikler neler?)
 Proje baştan aşağı revize edilerek günümüz e-ticaret standartlarına ve mobil cihazlara tam uyumlu hale getirildi:
 
 * **Responsive (Duyarlı) Tasarım:** Sayfa, farklı ekran boyutlarına (mobil, tablet, masaüstü) kusursuz uyum sağlayacak şekilde Bootstrap 5 Grid sistemi (`container`, `row`, `col`) ile baştan inşa edildi.
